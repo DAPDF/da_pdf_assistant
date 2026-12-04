@@ -1,6 +1,6 @@
 # DA PDF Assistant Community Edition
 
-[简体中文](README.md) · English
+[简体中文](README.cn.md) · English
 
 **Windows**
 
