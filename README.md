@@ -1,6 +1,6 @@
 # 鼎安 PDF 助手社区版
 
-简体中文 · [English](README.en.md)
+简体中文 · [English](README.md)
 
 **DA PDF Assistant Community Edition · Windows**
 
